@@ -1,0 +1,9 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.vladimirkorneevofficial_crypto.twa",
+        "sha256_cert_fingerprints": ["D2:3B:7D:88:8A:6D:03:D2:4C:0E:E1:E4:93:3A:F3:07:F9:53:8F:AD:3D:7A:74:0F:6F:F6:9D:F0:28:73:E4:37"]
+      }
+    }]
+    
